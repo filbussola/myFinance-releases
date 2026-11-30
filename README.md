@@ -26,3 +26,8 @@ su Android scarica l'APK e apre l'installazione.
 Le note di ogni versione sono nelle
 [Release](https://github.com/filbussola/myFinance-releases/releases) e, dentro
 l'app, in Impostazioni › Versione e aggiornamenti › Novità.
+
+## Privacy
+
+- [Informativa sulla privacy](https://filbussola.github.io/myFinance-releases/privacy_policy.html)
+- [Eliminazione dell'account e dei dati](https://filbussola.github.io/myFinance-releases/account_deletion.html)
